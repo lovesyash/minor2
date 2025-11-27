@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1",
+    "title": "Значки",
+    "vendor_code": "111",
+    "price": 300,
+    "img": "buy1.PNG"
+  },
+  {
+    "id": "2",
+    "title": "Фигурки Funko POP",
+    "vendor_code": "222",
+    "price": 3500,
+    "img": "buy2.JPG"
+  },
+  {
+    "id": "3",
+    "title": "Обложки на паспорт",
+    "vendor_code": "333",
+    "price": 399,
+    "img": "buy3.PNG"
+  },
+  {
+    "id": "4",
+    "title": "Кружка Азирафеля",
+    "vendor_code": "444",
+    "price": 800,
+    "img": "buy4.PNG"
+  }
+  ,
+  {
+    "id": "5",
+    "title": "Футболки",
+    "vendor_code": "555",
+    "price": 1200,
+    "img": "buy5.WEBP"
+  },
+  {
+    "id": "6",
+    "title": "Постеры",
+    "vendor_code": "666",
+    "price": 199,
+    "img": "buy6.PNG"
+  }
+]
